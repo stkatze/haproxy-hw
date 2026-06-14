@@ -8,7 +8,7 @@
   
 **Решение:**
 
-[HAProxy.cfg](https://github.com/stkatze/haproxy-hw/blob/main/configs/haproxy.cfg)
+[HAProxy.cfg](https://github.com/stkatze/haproxy-hw/blob/main/configs/task1/haproxy.cfg)
 
 ![img](img/Screenshot%202026-06-14%20at%2013.00.43.png)
 
@@ -20,6 +20,6 @@
 
 **Решение:**
 
-[HAProxy.cfg](https://github.com/stkatze/haproxy-hw/blob/main/configs/haproxy.cfg%20(1))
+[HAProxy.cfg](https://github.com/stkatze/haproxy-hw/blob/main/configs/task2/haproxy.cfg)
 
 ![img](img/Screenshot%202026-06-14%20at%2013.37.27.png)
